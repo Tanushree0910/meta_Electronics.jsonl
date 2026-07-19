@@ -3,3 +3,4 @@ pandas>=2.2          # tabular analysis
 pyarrow>=16.0         # optional: parquet export for faster reloads
 tqdm>=4.66            # progress bars for long streaming jobs
 python-dotenv>=1.0    # load DATA_PATH etc. from .env
+plotly>=5.24          # interactive heatmap visualization
